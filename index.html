@@ -26,8 +26,8 @@
     .wrap {padding:20px;max-width:600px;margin:auto}
 
     .logo {
-      width:140px;
-      height:140px;
+      width:200px;
+      height:200px;
       margin:auto;
       opacity:0;
       animation: logoReveal 1.2s ease forwards;
@@ -75,10 +75,11 @@
 
     .card-head{display:flex;justify-content:space-between;align-items:center}
 
-    .brand-mark{width:60px;height:60px}
-    .brand-mark.primary{width:80px;height:80px}
+    .brand-mark{width:88px;height:52px;display:flex;align-items:center;justify-content:center;border-radius:10px;flex-shrink:0}
+    .brand-mark.primary{width:96px;height:58px}
 
     .brand-mark img{width:100%;height:100%;object-fit:contain}
+    
 
     .bank-title{font-weight:bold;font-size:18px}
 
@@ -162,38 +163,10 @@
 <div class="card primary">
   <div class="card-head">
     <div>
-      <div class="bank-title">Banco Azteca</div>
+      <div class="bank-title">BBVA</div>
       <div>Principal</div>
     </div>
-    <div class="brand-mark primary"><img src="logo.png"></div>
-  </div>
-
-  <div class="card-number">1271 8001 3548 2415 77</div>
-
-  <div class="field">
-    Beneficiario
-    <div class="value-row">
-      Arturo Del Barrio Hernandez
-      <button class="copy-btn" data-copy="Arturo Del Barrio Hernandez">Copiar</button>
-    </div>
-  </div>
-
-  <div class="field">
-    CLABE
-    <div class="value-row">
-      127180013548241577
-      <button class="copy-btn" data-copy="127180013548241577">Copiar</button>
-    </div>
-  </div>
-</div>
-
-<div class="card">
-  <div class="card-head">
-    <div>
-      <div class="bank-title">BBVA</div>
-      <div>Alternativa</div>
-    </div>
-    <div class="brand-mark"><img src="logo.png"></div>
+    <div class="brand-mark primary"><img src="bbva.svg" alt="Logo BBVA"></div>
   </div>
 
   <div class="card-number">0121 8001 5188 5802 22</div>
@@ -215,9 +188,37 @@
   </div>
 </div>
 
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="bank-title">Oxxo</div>
+      <div>Secundaria</div>
+    </div>
+    <div class="brand-mark"><img src="oxxo.svg" alt="Logo OXXO"></div>
+  </div>
+
+  <div class="card-number">7289 6900 0186 3533 82</div>
+
+  <div class="field">
+    Beneficiario
+    <div class="value-row">
+      Arturo Del Barrio Hernandez
+      <button class="copy-btn" data-copy="Arturo Del Barrio Hernandez">Copiar</button>
+    </div>
+  </div>
+
+  <div class="field">
+    CLABE
+    <div class="value-row">
+      728969000186353382
+      <button class="copy-btn" data-copy="728969000186353382">Copiar</button>
+    </div>
+  </div>
 </div>
 
-<div class="footer">ADBA Diseño 2026</div>
+</div>
+
+<div class="footer">ADBA Diseño 2026 · <a href="https://www.adbadiseno.com" target="_blank" rel="noopener noreferrer">www.adbadiseno.com</a></div>
 
 </div>
 
@@ -241,3 +242,14 @@ document.querySelectorAll('.copy-btn').forEach(btn=>{
 
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
